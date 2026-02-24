@@ -147,4 +147,3 @@ export const getPincodeFromCoordinates = async (lat: number, lng: number): Promi
     return null;
   }
 };
-
